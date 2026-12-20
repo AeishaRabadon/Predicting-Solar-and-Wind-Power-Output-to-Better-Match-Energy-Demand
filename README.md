@@ -30,7 +30,7 @@ Polynomial regression (degree 4) on the original features performed best, raisin
 
 ## Files
 - `solar_wind_forecast.ipynb`: full analysis
-- `docs/`: project slides
+- Predicting Solar and Wind Power.pdf: project slides
 
 ## Setup
 Python with pandas, numpy, scikit-learn, TensorFlow/Keras, matplotlib, scipy, and requests. Set your EIA API key as an environment variable (`EIA_API_KEY`).
