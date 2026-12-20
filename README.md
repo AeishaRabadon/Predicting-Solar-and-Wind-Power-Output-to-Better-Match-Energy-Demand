@@ -1,7 +1,5 @@
 # Predicting-Solar-and-Wind-Power-Output-to-Better-Match-Energy-Demand
 
-Hourly CAISO grid generation forecasting from weather data, using regression and neural network models. Final project for UC Riverside ECE 16 (Data Science for Engineering Applications), done with Neha Velempati.
-
 ## Overview
 Solar and wind output depends on weather, not demand. This creates gaps between electricity supply and demand, which means fossil-fuel backup when supply falls short and wasted clean energy when it exceeds demand. This project models how weather conditions relate to hourly net generation on the CAISO grid.
 
