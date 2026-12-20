@@ -29,7 +29,7 @@ Polynomial regression (degree 4) on the original features performed best, raisin
 - Plan to add more years, regions, weather variables, and models
 
 ## Files
-- `solar_wind_forecast.ipynb`: full analysis
+- SolarWindPowerEnergyDemand.ipynb: full analysis
 - Predicting Solar and Wind Power.pdf: project slides
 
 ## Setup
